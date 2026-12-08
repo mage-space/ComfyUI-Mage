@@ -5,7 +5,7 @@ description = "Generate images, video, and audio in ComfyUI with Mage models suc
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
-dependencies = ["mage-space>=0.0.0,<0.1"]
+dependencies = ["mage-space>=0.0.0,<0.3"]
 classifiers = ["Development Status :: 4 - Beta"]
 
 [project.urls]
